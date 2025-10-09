@@ -73,9 +73,9 @@ void daftarMatkul(String matkul) {
 void main() {
   // Buat object mahasiswa biasa
   var mhs1 = Mahasiswa(
-  nama: "Budi Santoso",
-  nim: "123456",
-  jurusan: "Informatika",
+  nama: "Muhamad Yajid Rizky",
+  nim: "1123150114",
+  jurusan: "Teknik Informatika",
   angkatan: 2022,
   );
 mhs1.tampilkanData();
